@@ -1,0 +1,33 @@
+{
+  "name": "booksapi",
+  "version": "1.0.0",
+  "description": "Api for books",
+  "keywords": [
+    "api",
+    "books",
+    "express",
+    "nodejs"
+  ],
+  "homepage": "https://github.com/MarioAlJim/BooksApi#readme",
+  "bugs": {
+    "url": "https://github.com/MarioAlJim/BooksApi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarioAlJim/BooksApi.git"
+  },
+  "license": "ISC",
+  "author": "Mario Jiménez",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "undici": "^7.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
